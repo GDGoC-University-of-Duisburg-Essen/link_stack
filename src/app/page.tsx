@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import logoImg from "../../public/assets/logo.png";
 import { links } from "@/config/links";
 import { LinkItem } from "@/components/LinkItem";
@@ -26,6 +27,12 @@ export default function Home() {
           <LinkItem key={link.id} link={link} />
         ))}
       </section>
+
+      <footer className="footer">
+        <Link href="/internal" className="footer-link">
+          Internal Links
+        </Link>
+      </footer>
     </main>
   );
 }
