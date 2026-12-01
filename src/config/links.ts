@@ -29,12 +29,7 @@ export const links: LinkItemData[] = [
   },
   {
     id: 'certify',
-    url: '#',
-    isAlert: true,
-    alertText: {
-      de: 'Diese Plattform wird aktuell noch gewartet. Die erste Beta-Version wird voraussichtlich in den 1-2 Tagen hier veröffentlicht.',
-      en: 'This platform is currently still under maintenance. The first beta version will likely be published here in the next 1-2 days.',
-    },
+    url: 'https://gdg-certify.appwrite.network/',
     de: 'Event Zertifizierungen',
     en: 'Event Certify',
     iconType: 'image',
